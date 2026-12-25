@@ -1,0 +1,176 @@
+/* GENERAL WEBSITE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f6;
+    color: #4a0e2e;
+    margin: 0;
+}
+
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #e0218a, #ff85b8);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome {
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    color: #c91878;
+}
+
+
+/* CARDS */
+
+.card {
+    background-color: white;
+    border: 1px solid #ffc2dc;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(224, 33, 138, 0.08);
+}
+
+.card h2 {
+    color: #e0218a;
+    margin-top: 0;
+}
+
+
+/* STUDY LINKS */
+
+.links-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links-grid a {
+    background-color: #ffe3ef;
+    color: #9e115d;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.links-grid a:hover {
+    background-color: #ffadd2;
+    transform: translateY(-2px);
+}
+
+
+/* TO DO LIST */
+
+.todo-input {
+    display: flex;
+    gap: 10px;
+}
+
+.todo-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 2px solid #ffc2dc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #e0218a;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff4da6;
+}
+
+
+/* TASK ITEMS */
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #fff5f9;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+li label {
+    overflow-wrap: anywhere;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.delete-btn {
+    background-color: #ffc2dc;
+    color: #9e115d;
+    padding: 6px 10px;
+}
+
+
+/* MOBILE DESIGN */
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .todo-input {
+        flex-direction: column;
+    }
+
+    .todo-input button {
+        width: 100%;
+    }
+
+}

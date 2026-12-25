@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Success</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Success</h1>
+        <p>Your little space for productivity and success.</p>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Hello, welcome back!</h2>
+            <p>Let's make today productive.</p>
+        </section>
+
+        <!-- Study Resources -->
+        <section class="card">
+            <h2>My Study Resources</h2>
+
+            <div class="links-grid">
+
+                <a href="https://www.revisiondojo.com/home" target="_blank">
+                    RevisionDojo
+                </a>
+
+                <a href="https://www.christosnikolaidis.com/en/" target="_blank">
+                    Math Resources
+                </a>
+
+                <a href="https://www.notion.so" target="_blank">
+                    Notion
+                </a>
+
+            </div>
+        </section>
+
+        <!-- To Do List -->
+        <section class="card">
+            <h2>My To-Do List</h2>
+
+            <div class="todo-input">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                >
+
+                <button id="addTaskButton">Add Task</button>
+            </div>
+
+            <ul id="taskList">
+            </ul>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
